@@ -1,6 +1,7 @@
 title: doplnit-reference
-author: "[DOPLNIT: Jméno autora]"
-company: "[DOPLNIT: Firma / organizace]"
-quote: "[DOPLNIT: Skutečná citace, zveřejnit pouze se souhlasem autora.]"
-published: false
-order: 99
+author: Goldbeck
+company: Goldbeck Česká republika
+quote: '[DOPLNIT: Skutečná citace, zveřejnit pouze se souhlasem autora.]'
+projectHref: www.goldbeck.cz
+published: true
+order: 1
